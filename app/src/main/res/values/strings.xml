@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Caf-Amazon</string>
+    <string name="hint_title">Title (single line)</string>
+    <string name="hint_message">Message (multiline)</string>
+    <string name="checkbox_include_title">Include title as subject</string>
+    <string name="button_share">Share</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="error_empty">Please enter some text to share</string>
+</resources>
